@@ -10,6 +10,8 @@ import org.springframework.data.jpa.domain.Specification;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.Collections;
+
+// This controller provides endpoints for browsing the product catalog, including listing categories,
 import java.util.List;
 import java.util.stream.Collectors;
 
